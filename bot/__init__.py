@@ -1,0 +1,1 @@
+"""Daily paper-trading bot. Paper-only (CONSTITUTION I). See bot/PLAN.md."""

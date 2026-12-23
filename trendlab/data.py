@@ -33,6 +33,9 @@ def load(ticker, start=config.START, end=None, force=False):
                       progress=False)["Close"]
     px = raw.squeeze().dropna()
     px.name = "Close"
+    if px.empty:
+        # Better a loud error here than a silent empty backtest downstream.
+        raise ValueError(f"yfinance returned no rows for {ticker}")
 
     px.to_frame().to_csv(csv_path)
     meta = {
