@@ -1,0 +1,5 @@
+# Tooling for regenerating the artifacts (notebook + PDF); the study itself
+# only needs requirements.txt. Pinned per Constitution Art. II.4.
+nbconvert==7.18.0
+ipykernel==7.4.0
+fpdf2==2.9.0
