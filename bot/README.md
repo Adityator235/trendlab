@@ -8,10 +8,13 @@ it is down — and it never touches real money.
 ## How it works (one breath)
 
 1. Once a trading day after the close, read the SMA-crossover signal on SPY.
-2. If the signal flips, queue a market order (day, extended hours off) that
+2. Volatility control: if recent realized vol is too hot, sit in cash.
+3. If the signal flips, queue a market order (day, extended hours off) that
    fills at the next open.
-3. Guard rails: dry-run by default, position limit, duplicate-order stop, and
+4. Guard rails: dry-run by default, position limit, duplicate-order stop, and
    a log line for every decision.
+
+To run it on a schedule, see `SCHEDULING.md`.
 
 ## Run it
 
