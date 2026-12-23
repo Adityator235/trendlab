@@ -15,6 +15,5 @@
 
 ## Before listing / pitching
 
-- [ ] After the Jan 16 regional (Constitution VII).
 - [ ] AI assistance disclosed.
 - [ ] Only claimed what the owner can explain.

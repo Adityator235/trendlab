@@ -42,5 +42,4 @@ Alpaca paper only · run daily 8pm ET · market order for next open
 (time_in_force="day", extended hours off) · SMA crossover on SPY, stocks
 only · keys in uncommitted .env · dry-run + position limits +
 duplicate-order protection + logging + tests · backtest assumes next-open
-fills · computer on at run time · build/test/run now; outreach + public
-launch held until after the Jan 16 BPA regional.
+fills · computer on at run time.
