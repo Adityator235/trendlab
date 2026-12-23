@@ -49,10 +49,13 @@ Estimates are hours of focused work. Dependencies block start until met.
 
 ## Phase 3 — artifact
 
-- [ ] **T-030** `notebooks/demo.ipynb` regenerated from the package. ~1h Deps: T-023
-- [ ] **T-031** README: headline metrics, two charts, limitations, citations. ~1h Deps: T-030
-- [ ] **T-032** `docs/writeup.md` → PDF (1–2 pages). ~2h Deps: T-031
-- [ ] **T-033** Run `CHECKLIST.md` pre-email gate end to end. ~0.5h Deps: T-032
+- [x] **T-030** `notebooks/demo.ipynb` regenerated from the package (executed,
+  outputs embedded, no errors). ~1h Deps: T-023
+- [x] **T-031** README: headline metrics, two charts, limitations, citations. ~1h Deps: T-030
+- [x] **T-032** `docs/writeup.md` → PDF (2 pages, figures embedded; fpdf2 2.9). ~2h Deps: T-031
+- [x] **T-033** Run `CHECKLIST.md` pre-email gate end to end (section C checked;
+  guard test `test_tune_guard.py` added to make the tuning-isolation AC real).
+  ~0.5h Deps: T-032
 
 ## Phase 4 — outreach (owner-dependent)
 

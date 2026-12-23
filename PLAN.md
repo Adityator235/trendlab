@@ -110,6 +110,7 @@ moved out entirely.
 | 8 | 2026-12-23 | `tests/test_bootstrap.py` added (not in original §1 test list): a CI is validated by coverage rate over 50 no-skill simulations, because a single draw proved unstable (one seed landed ~3σ from zero). |
 | 9 | 2026-12-23 | Sub-period and walk-forward tables slice RETURNS from full-series signals; short slices lose SMA warmup. NaN Sharpe = rule in cash all window (a finding, not an error). |
 | 10 | 2026-12-23 | Walk-forward pooled table added to the runner to satisfy FR-05 (6 folds/strategy, annual refit). |
+| 11 | 2026-12-23 | `requirements-dev.txt` (nbconvert, ipykernel, fpdf2) for artifact regeneration; fpdf2 2.9 API (FPDF class, explicit XPos/YPos cursors); `test_tune_guard.py` added to make the T-013 tuning-isolation AC a test, not a comment. |
 
 ## 6. Changelog
 
@@ -126,3 +127,7 @@ moved out entirely.
   momentum's Sharpe-difference CI vs B&H covers 0 on all five assets; SMA is
   significantly WORSE on SPY/QQQ/EFA; DSR 0.02/0.19 says selection bias likely
   explains the apparent skill; heatmap shows train winner ≠ OOS winner.
+- **v0.4 (2026-12-23)** — Phase 3 complete: executed `notebooks/demo.ipynb`
+  (outputs embedded), README with headline tables/figures/limitations,
+  `docs/writeup.md` + 2-page PDF, guard test added (10 tests green), pre-email
+  gate (CHECKLIST C) checked end to end.

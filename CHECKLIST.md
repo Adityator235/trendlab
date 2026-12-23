@@ -18,18 +18,18 @@ Run these in order. Any unchecked box blocks the stage named in its header.
 
 ## C. Before publishing results (Phase 3)
 
-- [ ] Look-ahead test present and verified to fail when broken.
-- [ ] Cost identity test present and verified to fail when broken.
-- [ ] Metrics verified against a hand-computed series.
-- [ ] Tuning code provably cannot index test rows (guard test).
-- [ ] Bootstrap seed fixed; CI reported for Sharpe and Sharpe difference.
-- [ ] Walk-forward folds documented (min train, refit cadence, test length).
-- [ ] Multi-asset results reported under protocol A with protocol B as sensitivity.
-- [ ] Cost sensitivity (5 vs 10 bps) reported.
-- [ ] Sub-period table includes 2022 and the 2025-04 stress window.
-- [ ] Limitations stated in README as prominently as results (regime, grid size,
+- [x] Look-ahead test present and verified to fail when broken (2026-12-23).
+- [x] Cost identity test present and verified to fail when broken.
+- [x] Metrics verified against a hand-computed series.
+- [x] Tuning code provably cannot index test rows (guard test, T-013 AC).
+- [x] Bootstrap seed fixed; CI reported for Sharpe and Sharpe difference.
+- [x] Walk-forward folds documented (min train, refit cadence, test length).
+- [x] Multi-asset results reported under protocol A with protocol B as sensitivity.
+- [x] Cost sensitivity (5 vs 10 bps) reported.
+- [x] Sub-period table includes 2022 and the 2025-04 stress window.
+- [x] Limitations stated in README as prominently as results (regime, grid size,
       constant rf, yfinance terms, no slippage/taxes).
-- [ ] Every statistical method cited by name.
+- [x] Every statistical method cited by name.
 
 ## D. Before sending any email (Phase 4)
 
