@@ -1,0 +1,14 @@
+# Secrets — never commit (Constitution Art. IV)
+/config*.py
+*secret*
+
+# Workspace clutter from the old Trading-Strat zip (PLAN.md §1)
+zipfile/
+extracted/
+
+# Caches & build artifacts
+data/cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+results.png
