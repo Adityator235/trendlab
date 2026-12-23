@@ -12,3 +12,5 @@ Version 0.1 · 2026-12-23 · `[ ]` open · `[x]` done
   (`bot/backtest.py`, entry at next open).
 - [x] **B-007** Tests: timing, limits, dedup, dry-run (all green).
 - [x] **B-008** README section: market problem + timing, in plain words.
+- [x] **B-009** Schedule it: `SCHEDULING.md` (Task Scheduler + cron).
+- [x] **B-010** Volatility-control overlay in `rules.py` + tests.
