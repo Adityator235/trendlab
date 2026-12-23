@@ -99,3 +99,8 @@ decisions) · `TASKS.md` (work items) · `CHECKLIST.md` (gates) ·
 
 Regenerate everything with `python -m trendlab.report`; every number above is
 produced by that one command.
+
+## Related
+
+The options wheel bot is a separate project:
+[wheel-bot](https://github.com/Adityator235/wheel-bot).
