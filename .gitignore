@@ -1,6 +1,8 @@
 # Secrets — never commit (Constitution Art. IV)
 /config*.py
 *secret*
+.env
+bot/bot.log
 
 # Workspace clutter from the old Trading-Strat zip (PLAN.md §1)
 zipfile/

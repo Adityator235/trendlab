@@ -15,6 +15,7 @@ def summarize(r, rf_annual=config.RF_ANNUAL):
     ann = (1 + r).prod() ** (config.TRADING_DAYS / len(r)) - 1
     std = r.std()
     rf_daily = rf_annual / config.TRADING_DAYS
+    # Zero volatility means Sharpe is undefined; report nan, not a fake number.
     sharpe = ((r.mean() - rf_daily) / std * np.sqrt(config.TRADING_DAYS)
               if std > 0 else float("nan"))
     eq = (1 + r).cumprod()

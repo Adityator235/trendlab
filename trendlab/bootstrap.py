@@ -17,11 +17,20 @@ _TRADING_DAYS = config.TRADING_DAYS
 
 
 def _block_starts(n, L, B, rng):
-    """(B, n) matrix of original indices, contiguous blocks wrapped to fit."""
+    """(B, n) matrix of original indices, contiguous blocks wrapped to fit.
+
+    One RNG draw for every block start (so the seed stays reproducible), then
+    a plain loop stitches the blocks into rows instead of a dense reshape.
+    """
     tiles = int(np.ceil(n / L))
     starts = rng.integers(0, n - L + 1, size=(B, tiles))
-    idx = (starts[:, :, None] + np.arange(L)[None, None, :]).reshape(B, tiles * L)
-    return idx[:, :n] % n
+    rows = np.empty((B, n), dtype=int)
+    for b in range(B):
+        row = []
+        for s in starts[b]:
+            row.extend((int(s) + k) % n for k in range(L))
+        rows[b] = row[:n]
+    return rows
 
 
 def _sharpe_rows(samp, rf_daily):
