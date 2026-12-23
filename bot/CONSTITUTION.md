@@ -28,9 +28,3 @@ Never committed. `.gitignore` covers it. Keys are read from the environment.
 
 AI-assisted work is disclosed when pitched or listed; we claim only what we
 can explain ourselves.
-
-## VII. Hold (clarified 2026-12-23)
-
-The BPA hold covers the **professor outreach** and the **public/production
-launch**, which happen after the Jan 16 regional. Building, testing,
-dry-running and paper-running the bot are fine before that.
