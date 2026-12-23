@@ -1,0 +1,6 @@
+# Pinned to the versions this repo was built and tested on (Constitution Art. II.4).
+numpy==2.4.6
+pandas==3.1.2
+matplotlib==3.11.2
+yfinance==1.9.0
+pytest==9.0.2
