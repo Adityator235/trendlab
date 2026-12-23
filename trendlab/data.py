@@ -49,3 +49,12 @@ def load(ticker, start=config.START, end=None, force=False):
     }
     meta_path.write_text(json.dumps(meta, indent=2))
     return px
+
+
+def load_frame(ticker, start=config.START, end=None):
+    """Open+Close frame for the open-fill bot backtest. No cache: keep simple."""
+    raw = yf.download(ticker, start=start, end=end, auto_adjust=True,
+                      progress=False)
+    if isinstance(raw.columns, pd.MultiIndex):
+        raw.columns = raw.columns.get_level_values(0)
+    return raw[["Open", "Close"]].dropna(how="all")

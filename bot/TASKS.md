@@ -8,7 +8,7 @@ Version 0.1 · 2026-12-23 · `[ ]` open · `[x]` done
   `trendlab.strategies`).
 - [x] **B-004** `safety.py`: dry-run, position limit, duplicate-order protection.
 - [x] **B-005** `bot.py` daily runner + decision logging (dry-run verified).
-- [ ] **B-006** Open-fill backtest mode so backtest matches live timing.
-- [~] **B-007** Tests: timing, limits, dedup, dry-run (limits/dedup/dry-run
-  done; timing test still open).
-- [ ] **B-008** README section: market problem + timing, in plain words.
+- [x] **B-006** Open-fill backtest mode so backtest matches live timing
+  (`bot/backtest.py`, entry at next open).
+- [x] **B-007** Tests: timing, limits, dedup, dry-run (all green).
+- [x] **B-008** README section: market problem + timing, in plain words.
